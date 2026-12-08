@@ -1,0 +1,8 @@
+{
+  "appId": "com.zofrenia.social",
+  "appName": "Zofreni'A",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
